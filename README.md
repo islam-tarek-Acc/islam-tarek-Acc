@@ -3,14 +3,14 @@
 </div>
 
 <div align="center">
-  <img src="8-portrait-circle.png" alt="Islam Tareq" width="180">
+  <img src="9-portrait-circle.png" alt="Islam Tareq" width="180">
 </div>
 
 <p align="center"><b>General accountant</b> with hands-on experience in financial management, auditing and reporting. I handle daily accounting operations, financial reports and inventory audits, and I use advanced Excel and Pivot Tables to turn numbers into clear reports. My goal is to grow into financial analysis and consultancy.</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/islam-tareq-acc"><img src="https://img.shields.io/badge/LinkedIn-islam--tareq--acc-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://islamtar.github.io/islamtareq.github.io/"><img src="https://img.shields.io/badge/Portfolio-CV%20website-C9A84C?style=for-the-badge&logoColor=black" alt="Portfolio"></a>
+  <a href="https://islam-tarek-acc.github.io/"><img src="https://img.shields.io/badge/Portfolio-CV%20website-C9A84C?style=for-the-badge&logoColor=black" alt="Portfolio"></a>
 </p>
 
 ## Experience
@@ -37,4 +37,4 @@
 
 ## Links
 
-[LinkedIn](https://www.linkedin.com/in/islam-tareq-acc) · [Portfolio website](https://islamtar.github.io/islamtareq.github.io/)
+[LinkedIn](https://www.linkedin.com/in/islam-tareq-acc) · [Portfolio website](https://islam-tarek-acc.github.io/)
