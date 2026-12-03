@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/islam-tareq-acc"><img src="https://img.shields.io/badge/LinkedIn-islam--tareq--acc-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://islam-tarek-acc.github.io/"><img src="https://img.shields.io/badge/Portfolio-CV%20website-C9A84C?style=for-the-badge&logoColor=black" alt="Portfolio"></a>
+  <a href="https://islam-tareq-acc.github.io/"><img src="https://img.shields.io/badge/Portfolio-CV%20website-C9A84C?style=for-the-badge&logoColor=black" alt="Portfolio"></a>
 </p>
 
 ## Experience
@@ -37,4 +37,4 @@
 
 ## Links
 
-[LinkedIn](https://www.linkedin.com/in/islam-tareq-acc) · [Portfolio website](https://islam-tarek-acc.github.io/)
+[LinkedIn](https://www.linkedin.com/in/islam-tareq-acc) · [Portfolio website](https://islam-tareq-acc.github.io/)
